@@ -53,6 +53,20 @@ Read from the APK's own manifest (verified 2026-12-23), or from the build spec w
 
 Still to read from their APKs: Browser, Feather, One TWS, MindMap Explorer, Tamil Movie Timeline, Universal Downloader. Open the APK and look at `AndroidManifest.xml`, or ask the app for its package with `adb shell pm list packages`.
 
+## Ready-to-run links (checked public 2026-12-23)
+
+A Drive file id works only while the file stays shared "anyone with the link". These four downloaded anonymously today:
+
+| app | version | drive file id |
+|---|---|---|
+| Smiley Gallery | 2.14 | `1Hsb2yE_jjZSFKB-bVw9nwaXh7MQIFpVv` |
+| Smilo | 4.8 | `1lU6wd-oMsu3g4Z6F-NNqRCuP0viTz9rc` |
+| SnapClean | 3.9 | `1iKnm7qwK9i3KBkVV2nRSBUvLToQ_nqgC` |
+| Smiley Music | 1.12 | `11J3G8payPKd_FcgsuvzgkWeFTQ9BaSi_` |
+| Image to Text | 1.3 | `1jv0_dhras0VQ286Fcu92CeYPMMd2c5DB` |
+
+The other apps' newest builds came back as a Google sign-in page, so their files are not link-shared. Open the newest build in Drive, Share, "Anyone with the link", then use its id.
+
 ## The free model
 
 `model=gemini:<name>` runs Gemini CLI with the key in the `GEMINI_API_KEY` secret. Google's free tier today covers `gemini-3.8-flash`, `gemini-3.6-flash`, `gemini-3.1-flash-lite` and `gemini-3-flash-preview` at no charge, input and output, and they read images. Limits are per Google project and per day, so a run is one phone and a handful of runs a day. If a run stops on a quota error, wait for the daily reset (midnight Pacific) or use another key.
